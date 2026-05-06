@@ -1,0 +1,15 @@
+# Secret Credentials
+.env
+
+# Python Environment
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+db/*.db
+
+# IDE Settings
+.vscode/
+.idea/
